@@ -2,7 +2,7 @@ export function initBackToTop(){
     const container = document.querySelector('.box-back-to-top');
     const loadingIndicator = document.querySelector('.loading-indicator');
     const btnBackToTop = document.querySelector('#btnBackToTop');
-    const isLoading = false;
+    let isLoading = false;
 
     container.addEventListener('scroll', ()=>{
         //Mostra ou esconde o button
@@ -27,7 +27,7 @@ export function initBackToTop(){
         setTimeout(()=>{
             for(let i = 0; i < 3; i++){
                 const post = document.createElement('div');
-                post.className.add('post');
+                post.className = 'post';
                 post.textContent = `Post ${container.children.length + 1}`;
                 container.appendChild(post);
             }
