@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infinite Scrolls</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="./js/main.js"></script>
+</head>
+<body>
+    <header><button id="toggle-dark">Mode dark</button></header>
+    <main>
+        <section id="infiniteScroll" class="scroll">
+            <div class="post">Post 1</div>
+            <div class="post">Post 2</div>
+            <div class="post">Post 3</div>
+            <div class="post">Post 4</div>
+            <div class="post">Post 5</div>
+            <div class="post">Post 6</div>
+            <div class="post">Post 7</div>
+            <div class="post">Post 8</div>
+            <div class="post">Post 9</div>
+            <div class="post">Post 10</div>
+        </section>
+
+        <section  class="scroll">
+            <div id="pagination" class="container">
+                <div class="post">Post 1</div>
+                <div class="post">Post 2</div>
+                <div class="post">Post 3</div>
+            </div>
+            <div class="pagination-controls">
+                <button class="previous" disabled>Previous</button>
+                <button class="next">Next</button>
+            </div>
+        </section>
+
+        <section class="scroll">
+            <div class="container" id="loadMore">
+                <div class="post">Post 1</div>
+                <div class="post">Post 2</div>
+                <div class="post">Post 3</div>
+            </div>
+            <div class="load-more-controls">
+                <button class="load-more">Load More</button>
+            </div>
+        </section>
+        <!--Infinite scroll with a button back to top-->
+        <section class="scroll scroll-top">
+            
+            <div class="box-back-to-top">
+                <div class="post">Post 1</div>
+                <div class="post">Post 2</div>
+                <div class="post">Post 3</div>
+                <div class="post">Post 4</div>
+                <div class="post">Post 5</div>
+                <div class="post">Post 6</div>
+            </div>
+            <div class="loading-indicator">Loading...</div>
+            <button class="btn-back-to-top" id="btnBackToTop">↑ Back to top</button>
+        
+        
+        </section>
+    </main>
+</body>
+</html>
